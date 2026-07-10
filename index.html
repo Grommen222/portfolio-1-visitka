@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Визитка</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #171a22;
+      --text: #f5f7fa;
+      --muted: #9ca3af;
+      --accent: #7c9cff;
+      --accent-2: #4fd1c5;
+      --border: rgba(255, 255, 255, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+      background: radial-gradient(circle at top, #172033 0%, var(--bg) 55%);
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+
+    .card {
+      width: min(100%, 760px);
+      background: rgba(23, 26, 34, 0.95);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+      overflow: hidden;
+      backdrop-filter: blur(14px);
+    }
+
+    .content {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 24px;
+      padding: 32px;
+    }
+
+    .info h1 {
+      margin: 0 0 10px;
+      font-size: clamp(2rem, 3vw, 2.8rem);
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+    }
+
+    .info p {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 1.02rem;
+      line-height: 1.7;
+    }
+
+    .services {
+      margin: 20px 0 24px;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .services li {
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      color: #e5e7eb;
+    }
+
+    .telegram-btn {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 10px 25px rgba(124, 156, 255, 0.25);
+    }
+
+    .telegram-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px rgba(124, 156, 255, 0.35);
+    }
+
+    .photo {
+      min-height: 260px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #304f8f, #4fd1c5 70%, #7c9cff);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.1rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 700px) {
+      .content {
+        grid-template-columns: 1fr;
+      }
+
+      .photo {
+        min-height: 220px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <section class="content">
+      <div class="info">
+        <h1>Сергей Владимирович</h1>
+        <p>Создаю интерфейсы, которые выглядят чисто, стильно и помогают бизнесу выделяться.</p>
+
+        <ul class="services">
+          <li>Разработка landing page</li>
+          <li>UI-обновление сайтов</li>
+          <li>Поддержка и улучшение вёрстки</li>
+        </ul>
+
+        <a class="telegram-btn" href="https://t.me/lanrren" target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
+      </div>
+
+      <div class="photo" aria-label="Фото-заглушка">Фото</div>
+    </section>
+  </main>
+</body>
+</html>
